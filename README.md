@@ -1,4 +1,4 @@
-# my-plugin-too-5-for-Claude-on-python-3.12
+# my-plugin-top-5-for-Claude-on-python-3.12
 
 A collection of Python 3.12 [MCP](https://modelcontextprotocol.io) servers that expose
 WhatsApp (Green API), Telegram, NVIDIA AI, VirtualBox, desktop apps, dev tools, media
