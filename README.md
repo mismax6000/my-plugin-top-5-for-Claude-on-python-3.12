@@ -51,6 +51,17 @@ your values, or set them as user environment variables before starting Claude De
 
 > Never commit `.env` or real credentials. The included `.gitignore` already excludes them.
 
+## Install as a Claude plugin
+
+The repository is also a valid Claude plugin (`.claude-plugin/plugin.json` + `.mcp.json` +
+`skills/mcp-toolkit/SKILL.md`). Zip the repository contents so that `.claude-plugin/` is at
+the archive root, then in the Claude app open **Plugins → Upload a plugin** and select the
+zip.
+
+Local MCP servers load in Cowork tasks and in Claude Code, not in claude.ai chat. After
+uploading, open a Cowork task and ask Claude which tools it has. Set the credential
+environment variables first, or use a copy of `.mcp.json` with the values filled in.
+
 ## Claude Desktop setup
 
 Copy `claude_desktop_config.example.json` into your Claude Desktop configuration and update

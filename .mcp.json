@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "green-api-whatsapp": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/whatsapp_mcp_server.py"],
+      "env": {
+        "GREEN_API_INSTANCE_ID": "${GREEN_API_INSTANCE_ID}",
+        "GREEN_API_TOKEN": "${GREEN_API_TOKEN}",
+        "GREEN_API_BASE_URL": "${GREEN_API_BASE_URL}"
+      }
+    },
+    "telegram-user": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/telegram_mcp_server.py"],
+      "env": {
+        "TELEGRAM_API_ID": "${TELEGRAM_API_ID}",
+        "TELEGRAM_API_HASH": "${TELEGRAM_API_HASH}",
+        "TELEGRAM_BOT_TOKEN": "${TELEGRAM_BOT_TOKEN}"
+      }
+    },
+    "nvidia-ai": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/nvidia_mcp_server.py"],
+      "env": {
+        "NVIDIA_API_KEY": "${NVIDIA_API_KEY}"
+      }
+    },
+    "virtualbox-pc": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/virtualbox_mcp_server.py"]
+    },
+    "desktop-apps": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/desktop_apps_mcp_server.py"]
+    },
+    "dev-tools": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/dev_tools_mcp_server.py"]
+    },
+    "media-devices": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/media_devices_mcp_server.py"]
+    },
+    "ai-router": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/servers/ai_router_mcp_server.py"]
+    }
+  }
+}
