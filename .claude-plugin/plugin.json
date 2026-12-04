@@ -1,7 +1,7 @@
 {
   "name": "my-plugin-tools-5",
   "displayName": "My Plugin Tools 5",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Eight local MCP servers for WhatsApp (Green API), Telegram, NVIDIA AI, VirtualBox, Windows desktop apps, dev tools, media devices, and a local AI site router.",
   "author": {
     "name": "mismax6000",

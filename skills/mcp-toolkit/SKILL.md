@@ -20,7 +20,20 @@ The WhatsApp, Telegram, and NVIDIA servers also need credentials in environment 
 ## WhatsApp (server `green-api-whatsapp`)
 
 - `whatsapp_status` — check that the Green API instance is authorized.
-- `send_whatsapp_message(phone, message)` — send a text message. `phone` must be digits only with the country code.
+- `whatsapp_account_info` — show the connected WhatsApp number, state, device, and avatar. Use this when the user asks "what is my WhatsApp number" or "am I connected".
+- `send_whatsapp_message(phone, message)` — send a text message from the connected number. `phone` must be digits only with the country code.
+- `whatsapp_send_to_self(message)` — send a message from the connected number to its own "Saved messages" chat.
+- `send_whatsapp_file(phone, url_file, file_name, caption)` — send an image, video, audio, or document by public URL.
+- `whatsapp_list_chats(count)` — list recent chats, newest first.
+- `whatsapp_chat_history(chat, count)` — read the last messages of a chat. `chat` accepts a phone number, `@c.us`, `@g.us`, or `@lid`.
+- `whatsapp_list_contacts(count, groups_only)` — list contacts or groups.
+- `whatsapp_contact_info(phone)` — show the WhatsApp profile for a number.
+- `whatsapp_check_number(phone)` — check whether a number is registered on WhatsApp.
+- `whatsapp_last_incoming(minutes)` — show incoming messages from the last N minutes.
+- `whatsapp_last_outgoing(minutes)` — show outgoing messages from the last N minutes.
+- `whatsapp_mark_chat_read(chat)` — mark a chat as read.
+
+The connected number is the WhatsApp account linked to the Green API instance. All sends come from that number. Confirm with the user before sending a message to a real person.
 
 ## Telegram (server `telegram-user`)
 

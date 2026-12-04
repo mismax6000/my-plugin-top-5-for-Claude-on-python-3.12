@@ -8,7 +8,7 @@ devices, and a local AI site router as tools for Claude Desktop and other MCP cl
 
 | Server | File | Description |
 | --- | --- | --- |
-| `green-api-whatsapp` | `servers/whatsapp_mcp_server.py` | Check a Green API instance and send WhatsApp messages. |
+| `green-api-whatsapp` | `servers/whatsapp_mcp_server.py` | Manage the connected WhatsApp number: account info, chats, history, contacts, sending text and files. |
 | `telegram-user` | `servers/telegram_mcp_server.py` | Check Telegram credentials and send messages through the Bot API. |
 | `nvidia-ai` | `servers/nvidia_mcp_server.py` | Ask NVIDIA-hosted models (OpenAI-compatible API). |
 | `virtualbox-pc` | `servers/virtualbox_mcp_server.py` | List, start, stop, snapshot VMs and run guest commands. |
@@ -38,7 +38,7 @@ your values, or set them as user environment variables before starting Claude De
 | --- | --- | --- |
 | `GREEN_API_INSTANCE_ID` | WhatsApp | Green API instance ID |
 | `GREEN_API_TOKEN` | WhatsApp | Green API token |
-| `GREEN_API_BASE_URL` | WhatsApp | Instance URL, e.g. `https://<instance>.api.greenapi.com` |
+| `GREEN_API_BASE_URL` | WhatsApp | Optional API host. Defaults to `https://<first 4 digits of the instance id>.api.greenapi.com` |
 | `TELEGRAM_API_ID` | Telegram | Telegram API ID |
 | `TELEGRAM_API_HASH` | Telegram | Telegram API hash |
 | `TELEGRAM_BOT_TOKEN` | Telegram | Bot token used for sending |
@@ -82,7 +82,7 @@ Example entry:
       "env": {
         "GREEN_API_INSTANCE_ID": "your-instance-id",
         "GREEN_API_TOKEN": "your-token",
-        "GREEN_API_BASE_URL": "https://your-instance.api.greenapi.com"
+        "GREEN_API_BASE_URL": "https://7107.api.greenapi.com"
       }
     }
   }

@@ -6,7 +6,7 @@
       "env": {
         "GREEN_API_INSTANCE_ID": "your-instance-id",
         "GREEN_API_TOKEN": "your-token",
-        "GREEN_API_BASE_URL": "https://your-instance.api.greenapi.com"
+        "GREEN_API_BASE_URL": "https://7107.api.greenapi.com"
       }
     },
     "telegram-user": {
